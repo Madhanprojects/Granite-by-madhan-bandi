@@ -12,7 +12,7 @@
 
 ActiveRecord::Schema[8.0].define(version: 2026_12_31_052142) do
   create_table "tasks", force: :cascade do |t|
-    t.text "title"
+    t.text "body"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end
